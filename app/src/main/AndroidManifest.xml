@@ -2,7 +2,7 @@
  <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"/>
  <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
- <queries><package android:name="com.spotify.music"/><package android:name="com.google.android.apps.youtube.music"/><package android:name="ru.yandex.music"/></queries>
+ <queries><intent><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent><package android:name="com.spotify.music"/><package android:name="com.google.android.apps.youtube.music"/><package android:name="ru.yandex.music"/></queries>
  <application android:label="Flip Music" android:theme="@style/AppTheme" android:icon="@drawable/icon" android:allowBackup="false" android:resizeableActivity="true">
   <activity android:name=".PlayerActivity" android:exported="true" android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboardHidden|density">
    <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
