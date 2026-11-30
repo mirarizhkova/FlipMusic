@@ -1,7 +1,7 @@
 # Flip Music
 
-Android media controller and local audio player for Galaxy Z Flip cover screens. Experimental build; physical-device compatibility is not yet verified.
+Android media controller for Galaxy Z Flip cover screens. Experimental build; physical-device compatibility is not yet verified.
 
-Install Spotify, YouTube Music or Yandex Music separately and grant notification listener access. Use Good Lock / MultiStar if the cover screen does not expose the experimental widget.
+Grant notification listener access. For local files, start music in your existing player; Flip Music controls its active media session and queue. Install Spotify, YouTube Music or Yandex Music separately for the other sources. Use Good Lock / MultiStar if the cover screen does not expose the experimental widget.
 
 Debug APK: see GitHub Actions → Build Android APK → Artifacts.
