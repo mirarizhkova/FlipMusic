@@ -25,8 +25,16 @@ jobs:
           test -x "$SDKMANAGER"
           "$SDKMANAGER" --sdk_root="$SDK_ROOT" 'platforms;android-35' 'build-tools;35.0.0'
       - run: gradle :app:assembleDebug --stacktrace
+      - name: Name APK with app version
+        id: apk
+        run: |
+          VERSION=$(sed -n "s/.*versionName '\([^' ]*\)'.*/\1/p" app/build.gradle)
+          test -n "$VERSION"
+          mkdir -p dist
+          cp app/build/outputs/apk/debug/app-debug.apk "dist/FlipMusic-v$VERSION.apk"
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-artifact@v4
         with:
-          name: FlipMusic-debug
-          path: app/build/outputs/apk/debug/app-debug.apk
+          name: FlipMusic-v${{ steps.apk.outputs.version }}
+          path: dist/FlipMusic-v${{ steps.apk.outputs.version }}.apk
           if-no-files-found: error

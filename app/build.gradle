@@ -2,7 +2,7 @@ plugins { id 'com.android.application' }
 android {
  namespace 'com.flipmusic.player'
  compileSdk 35
- defaultConfig { applicationId 'com.flipmusic.player'; minSdk 29; targetSdk 34; versionCode 3; versionName '0.2.0' }
+ defaultConfig { applicationId 'com.flipmusic.player'; minSdk 29; targetSdk 34; versionCode 4; versionName '0.2.1' }
  compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
 }
 
